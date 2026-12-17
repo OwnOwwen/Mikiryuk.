@@ -1,0 +1,12 @@
+{
+  "tokenSecret": "30ab60337a01e88618ab922d3e00e71acc379d081f8efc11a2826ed5f0def985",
+  "bookings": [],
+  "platformSettings": {
+    "minimumSessionPrice": 50000,
+    "platformFeePercent": 10
+  },
+  "availability": {},
+  "notifications": [],
+  "quizAttempts": [],
+  "chatMessages": {}
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mikiryuk",
+  "version": "1.0.0",
+  "description": "MikirYuk — tutoring platform landing page and prototype (static site).",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test chat-core.test.js session-api.test.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
